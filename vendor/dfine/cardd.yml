@@ -1,0 +1,5 @@
+__include__: ['configs/dfine/dfine_hgnetv2_s_coco.yml']
+num_classes: 6
+remap_mscoco_category: false
+HGNetv2:
+  pretrained: false

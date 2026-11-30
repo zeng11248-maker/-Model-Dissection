@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "relocated_path_contains_chinese_and_spaces": true,
+  "runtime_dependencies_loaded_inside_bundle": true,
+  "user_source_import_and_checkpoint": true,
+  "repeat_photos": true,
+  "source_snapshot_independent": true,
+  "strict_weight_mismatch_error": true,
+  "history_after_restart": true,
+  "models": [
+    {
+      "model": "user-import",
+      "run": "20261201-012458-6782ed",
+      "events": 11,
+      "bytes": 14450760,
+      "passed": true
+    },
+    {
+      "model": "user-import",
+      "run": "20261201-012504-e9ae4b",
+      "events": 11,
+      "bytes": 14450760,
+      "passed": true
+    },
+    {
+      "model": "dcn-trained",
+      "run": "20261201-012511-c8c689",
+      "events": 627,
+      "bytes": 109436960,
+      "passed": true
+    },
+    {
+      "model": "dfine-s",
+      "run": "20261201-012527-2b2a31",
+      "events": 863,
+      "bytes": 357929812,
+      "passed": true
+    },
+    {
+      "model": "yolo26n",
+      "run": "20261201-012557-a1644f",
+      "events": 619,
+      "bytes": 117332960,
+      "passed": true
+    }
+  ],
+  "limit": "Validated on the current Windows host, not a clean Windows VM.",
+  "launcher_start_stop": true
+}

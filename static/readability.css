@@ -1,0 +1,59 @@
+/* Keep controls readable in a dense desktop workspace. */
+p{font-size:16px}
+.field,.field input,.field select{font-size:14px}
+.treeItem .itemType{font-size:14px}
+.sideTabs button,.sourceTabs button{font-size:14px}
+.panelHead b,.panelHead select{font-size:14px}
+.featureTools select,.featureTools input,.featureTools a{font-size:14px}
+.featureTools select{width:168px}
+.check{font-size:13px}
+.stepButtons button{font-size:14px}
+.card p{font-size:16px}
+#treeTools input,#treeTools select{font-size:13px}
+.lesson td,.lesson th{font-size:14px}
+.outputReading{border-top:2px solid var(--accent)}
+.outputReading h3{font-size:20px}
+.outputReading h4{font-size:15px;margin:22px 0 10px;color:var(--text)}
+.outputReading .outputPurpose{font-size:17px;color:#d6f3e8;line-height:1.9}
+.outputReading #outputDisplay{font-size:14px;color:var(--muted)}
+.outputCodeHead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.outputCodeHead span{font-family:Consolas,monospace;font-size:12px;color:var(--accent);overflow-wrap:anywhere}
+.outputReading .outputCodeLocation{font-size:12px;overflow-wrap:anywhere;color:var(--muted);margin:0 0 12px}
+#outputCode{max-height:330px;font-size:13px}
+.outputSteps{padding-left:24px;margin:0}
+.outputSteps li,.outputEvidence li{font-size:15px;line-height:1.95;color:#becfe2;padding-left:4px;margin:7px 0;overflow-wrap:anywhere}
+.outputSteps li::marker{color:var(--accent)}
+.outputEvidence{background:#0c1924;border:1px solid #29404d;border-radius:7px;padding:0 18px 12px;margin-top:22px}
+.outputEvidence ul{padding-left:19px}
+.modelHelp{font-size:11px;line-height:1.7;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere}
+.dfineGraphGroup{padding:16px 0;border-bottom:1px solid var(--line)}
+.dfineGraphGroup h3{font-size:16px;color:var(--accent)}
+.dfineGraphGroup button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px}
+.dfineGraphGroup button b{font-size:13px;overflow-wrap:anywhere}
+.dfineGraphGroup button small{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+
+/* The model navigator owns the central workspace instead of sharing upload space. */
+.sidebar{height:auto;max-height:calc(100vh - 16px);overflow:auto;align-self:start;top:8px}
+.sidebar .sideFooter{margin-top:12px}
+.moduleNavigator{margin:24px 0 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);overflow:hidden}
+.navigatorHeading{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 20px 12px}
+.navigatorHeading .eyebrow{margin-bottom:7px}
+.navigatorHeading h2{font-size:20px;margin:0}
+.navigatorHeading button{font-size:14px;flex-shrink:0}
+.moduleNavigator .sideTabs{border-top:0;padding:0 20px;gap:22px}
+.moduleNavigator #treeTools{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,.8fr);padding:16px 20px;gap:12px}
+.moduleNavigator #treeTools input,.moduleNavigator #treeTools select{font-size:14px;padding:11px}
+.moduleNavigator #treeTools select{padding-right:30px}
+.moduleNavigator .tree,.moduleNavigator .history{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));align-content:start;gap:10px;min-height:280px;max-height:440px;overflow:auto;overscroll-behavior:contain;padding:0 20px 20px;scrollbar-gutter:stable}
+.moduleNavigator .treeItem{margin:0;min-height:104px;padding:14px!important;border:1px solid var(--line);background:#131e2d;line-height:1.7}
+.moduleNavigator .treeItem.active{border-color:var(--accent);background:#1e3534;box-shadow:inset 3px 0 var(--accent)}
+.moduleNavigator .treeItem .itemType{font-size:16px}
+.moduleNavigator .treeItem .seq{font-size:13px;color:#9bb3ca}
+.moduleNavigator .treeItem small{font-size:13px;white-space:normal;overflow-wrap:anywhere}
+.moduleNavigator .emptySmall{grid-column:1/-1;align-self:center;font-size:14px}
+.moduleNavigator .history button{margin:0;padding:15px;overflow-wrap:anywhere}
+.moduleNavigator .history small{font-size:13px}
+.moduleNavigator.expanded .tree,.moduleNavigator.expanded .history{height:70vh;max-height:850px;min-height:360px}
+@media(min-width:1700px){.moduleNavigator .tree,.moduleNavigator .history{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
+@media(max-width:800px){.sidebar{position:static;max-height:none}.navigatorHeading{padding:16px}.navigatorHeading h2{font-size:18px}.moduleNavigator #treeTools{grid-template-columns:1fr;padding:12px 16px}.moduleNavigator .tree,.moduleNavigator .history{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));padding:0 16px 16px;max-height:420px}.moduleNavigator .treeItem{min-height:96px}.moduleNavigator .treeItem .itemType{font-size:15px}}
+.importModelButton{width:100%;margin-top:12px;font-size:14px;border-color:var(--accent)}#modelImportDialog{width:min(760px,94vw);max-width:760px}.importPath{display:flex;gap:8px;margin-top:6px}.importPath input{flex:1;margin-top:0}.importPath button{white-space:nowrap;font-size:13px}#modelImportDialog textarea{width:100%;margin-top:6px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:10px;font:14px Consolas,monospace}#modelImportDialog summary{margin-top:16px;cursor:pointer;color:var(--accent)}#scanEntries{margin-top:12px}

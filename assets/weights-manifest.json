@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "dcn-best.pt",
+    "bytes": 5469937,
+    "sha256": "62ac0f437b24fac8ee99be5fea96017a41d08349d011fd12b7c5f1ec0461187e",
+    "model": "YOLO26n DCNv2 CarDD",
+    "distribution": "portable only; omitted from source repository"
+  },
+  {
+    "filename": "dfine-best.pth",
+    "bytes": 41416181,
+    "sha256": "d3edc3188caace2a2560295c60ec07bf018a4f133f86c0821ece28ea5d520ed2",
+    "model": "D-FINE-S CarDD",
+    "distribution": "portable only; omitted from source repository"
+  },
+  {
+    "filename": "yolo26n.pt",
+    "bytes": 5544453,
+    "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "model": "YOLO26n official",
+    "distribution": "portable only; omitted from source repository"
+  }
+]

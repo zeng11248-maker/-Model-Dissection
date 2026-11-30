@@ -1,0 +1,15 @@
+runtime/
+.venv/
+cache/
+runs/
+models/imported/
+assets/weights/
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.7z
+*.pth
+*.pt
+*.bin
+*.safetensors

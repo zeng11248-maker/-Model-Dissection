@@ -1,0 +1,15 @@
+# Source setup baseline. Exact tested Windows runtime inventory is in the lock file.
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.210
+numpy==2.5.4
+Pillow==13.0.0
+PyYAML==6.0.3
+tensorboard==2.21.0
+scipy
+faster-coco-eval==1.8.0
+pycocotools==2.0.11
+calflops==0.3.2
+transformers==4.57.6
+loguru==0.8.0
+safetensors==0.8.0
